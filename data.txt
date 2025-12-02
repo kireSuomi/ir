@@ -1,0 +1,55 @@
+Remote decode
+
+Flip fan:
+  Address     : 0x80
+  Command     : 0x07
+  Full 32-bit : 0x807F07F8
+
+Light yellow:
+  Address     : 0x80
+  Command     : 0x1E
+  Full 32-bit : 0x807F1EE1
+
+
+Light blue:
+  Address     : 0x80
+  Command     : 0x1A
+  Full 32-bit : 0x807F1AE5
+
+Night light:
+  Address     : 0x80
+  Command     : 0x0C
+  Full 32-bit : 0x807F0CF3
+
+
+Brightness down:
+  Address     : 0x80
+  Command     : 0x05
+  Full 32-bit : 0x807F05FA
+
+Brightness up:
+  Address     : 0x80
+  Command     : 0x12
+  Full 32-bit : 0x807F12ED
+
+
+Button on:
+  Address     : 0x80
+  Command     : 0x1F
+  Full 32-bit : 0x807F1FE0
+
+Button off:
+  Address     : 0x80
+  Command     : 0x1C
+  Full 32-bit : 0x807F1CE3
+
+
+Fan speed up:
+  Address     : 0x80
+  Command     : 0x1B
+  Full 32-bit : 0x807F1BE4
+
+Fan speed down:
+  Address     : 0x80
+  Command     : 0x11
+  Full 32-bit : 0x807F11EE
